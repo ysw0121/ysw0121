@@ -16,7 +16,7 @@
 
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ysw0121&layout=compact&langs_count=15&card_width=330)](https://github.com/ysw0121/github-readme-stats)
-![Ysw's GitHub stats](https://github-readme-stats.vercel.app/api?username=ysw0121&show_icons=true&theme=tokyonight)
+![Ysw's GitHub stats](https://github-readme-stats.vercel.app/api?username=ysw0121&show_icons=true&theme=buefy)
 
 ## 🚀 My Projects
 
